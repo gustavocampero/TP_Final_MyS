@@ -1,6 +1,6 @@
-# IP core de una ALU de 32 bits con interfaz AXI4-Lite en Zynq-7000
+# Trabajo Práctico Final de Microarquitecturas y Softcores
 
-Trabajo Práctico Final de Microarquitecturas y Softcores.
+IP core de una ALU de 32 bits con interfaz AXI4-Lite en Zynq-7000.
 Autor: Gustavo Campero.
 
 Placa Digilent Arty Z7-10 (xc7z010clg400-1), Vivado / SDK 2018.1.
